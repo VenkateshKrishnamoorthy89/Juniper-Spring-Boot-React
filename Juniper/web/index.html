@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Juniper</title>
+  </head>
+  <body class="Juniper">
+    <header>
+      <strong><i></i>Juniper</strong><span id="account"></span
+      ><button hidden id="out">Sign out</button>
+    </header>
+    <main>
+      <form id="auth" hidden>
+        <small>PERSONAL FINANCE</small>
+        <h1>See where your money goes.</h1>
+        <label
+          >Username<input
+            required
+            pattern="[a-zA-Z0-9_\-]{3,40}"
+            maxlength="40"
+            name="username"
+            autocomplete="username"
+            title="3–40 letters, digits, underscores or hyphens"
+        /></label>
+        <label
+          >Password<input
+            type="password"
+            name="password"
+            required
+            minlength="8"
+            maxlength="64"
+            placeholder="8 or more characters"
+        /></label>
+        <div class="row">
+          <button class="primary">Sign in</button
+          ><button value="new">Create account</button>
+        </div>
+        <button type="button" id="demo">Explore a demo workspace →</button>
+      </form>
+      <app-root></app-root>
+    </main>
+    <div role="alert" id="error" hidden></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
