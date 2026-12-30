@@ -28,7 +28,7 @@ class WorkflowTest {
         assertEquals(BigDecimal.ZERO, controller.report("2026-06", () -> "alice").expenses());
         item.kind = "Expense";
         controller.update(id, item, () -> "alice");
-        assertEquals("Updated", controller.list(() -> "alice").getFirst().title);
+        assertEquals("Updated", controller.list(() -> "alice").get(0).title);
         assertEquals(item.amount, controller.report("2026-06", () -> "alice").expenses());
         assertEquals(BigDecimal.ZERO, controller.report("2026-07", () -> "alice").expenses());
         controller.delete(id, () -> "alice");
