@@ -68,7 +68,7 @@ Spring Boot serves the built frontend and JSON API on one origin. The browser us
 
 React hooks manage the editor and reporting month. The effect ignores superseded responses when switching months. Spring calculates totals with BigDecimal and excludes unpaid bills. Net cash flow equals monthly income less monthly expenses. It does not represent an account balance.
 
-Run `mvn test` for the in-memory integration test covering create, update, delete and cross-account access plus payment and month boundaries. GitHub Actions builds the Docker image on pushes and pull requests, including frontend compilation and Maven verification. For a GitHub portfolio, publish this directory as its own repository, keeping the screenshot and hidden workflow folder. Exclude generated files and personal data using the included .gitignore.
+Run `mvn test` for the in-memory integration test covering create, update, delete and cross-account access plus payment and month boundaries. GitHub Actions builds the Docker image on pushes and pull requests, including frontend compilation and Maven verification. The workflow is located at the repository root and builds this application directory. Exclude generated files and personal data using the included `.gitignore`.
 
 ## Hosting scope
 
